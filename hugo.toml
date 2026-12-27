@@ -4,7 +4,7 @@
 baseURL = "https://USERNAME.github.io/"
 
 title = "Artem Baranov"
-theme = "personal"
+theme = "hugo-coder"
 defaultContentLanguage = "ru"
 disableKinds = ["taxonomy", "term"]
 
