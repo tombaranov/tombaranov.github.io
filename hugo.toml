@@ -46,6 +46,8 @@ disableKinds = ["taxonomy", "term"]
     url = "https://medium.com/@tombaranov"
     icon = "medium"
 
-  
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
 
   
