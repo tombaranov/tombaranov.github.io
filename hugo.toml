@@ -1,0 +1,51 @@
+# Базовый URL сайта. Для GitHub Pages это один из двух вариантов:
+#   - личный сайт:  https://USERNAME.github.io/
+#   - сайт проекта: https://USERNAME.github.io/REPOSITORY/
+baseURL = "https://USERNAME.github.io/"
+
+title = "Artem Baranov"
+theme = "personal"
+defaultContentLanguage = "ru"
+disableKinds = ["taxonomy", "term"]
+
+[languages.ru]
+  locale = "ru-RU"
+  weight = 1
+
+[params]
+  # Имя, которое показывается в шапке и на главной.
+  author = "Artem Baranov"
+  # Короткое описание под именем (чем вы занимаетесь).
+  tagline = "Software Engineer, specialized in Android / Kotlin developments, interested in software architecture"
+
+  # Ссылки на соцсети. Меняйте URL на свои; icon выбирает иконку.
+  # Поддерживаются: devto, github, medium, linkedin, email
+
+  [[params.social]]
+    name = "LinkedIn"
+    url = "https://www.linkedin.com/in/tombaranov/"
+    icon = "linkedin"
+  
+  [[params.social]]
+    name = "Email"
+    url = "mailto:tombaranov@outlook.com"
+    icon = "email"
+
+  [[params.social]]
+    name = "GitHub"
+    url = "https://github.com/tombaranov"
+    icon = "github"
+
+  [[params.social]]
+    name = "Dev.to"
+    url = "https://dev.to/tombaranov"
+    icon = "devto"
+
+  [[params.social]]
+    name = "Medium"
+    url = "https://medium.com/@tombaranov"
+    icon = "medium"
+
+  
+
+  

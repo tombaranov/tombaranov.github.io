@@ -1,0 +1,14 @@
+{{ define "main" }}
+<article class="page post">
+  <div class="container container-narrow">
+    <header class="post-header">
+      <h1>{{ .Title }}</h1>
+      {{ with .Date }}<time datetime="{{ .Format "2006-01-02" }}">{{ .Format "02.01.2006" }}</time>{{ end }}
+    </header>
+    <div class="prose">{{ .Content }}</div>
+    {{ $back := "#blog" }}
+    {{ if eq .Section "portfolio" }}{{ $back = "#portfolio" }}{{ end }}
+    <a class="back" href="{{ printf "%s%s" site.Home.RelPermalink $back }}">← Back</a>
+  </div>
+</article>
+{{ end }}

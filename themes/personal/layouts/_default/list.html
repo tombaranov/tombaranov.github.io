@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="page">
+  <div class="container">
+    <h1 class="section-heading">{{ .Title }}</h1>
+    {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+    <div class="post-list">
+      {{ range .Pages.ByDate.Reverse }}
+      <article class="post-item">
+        <h2 class="post-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>
+        {{ with .Summary }}<p>{{ . }}</p>{{ end }}
+        <a class="read-more" href="{{ .RelPermalink }}">Open →</a>
+      </article>
+      {{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}

@@ -1,0 +1,8 @@
+# Сгенерированные Hugo файлы
+/public/
+/resources/
+/.hugo_build.lock
+/.hugo_cache/
+
+# Системные файлы
+.DS_Store

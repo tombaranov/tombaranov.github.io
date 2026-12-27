@@ -1,0 +1,11 @@
+{{ $base := site.Home.RelPermalink }}
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="{{ $base }}">{{ site.Title }}</a>
+    <nav class="nav">
+      <a href="{{ $base }}#about">About me</a>
+      <a href="{{ $base }}#portfolio">Portfolio</a>
+      <a href="{{ $base }}#blog">Blog</a>
+    </nav>
+  </div>
+</header>
